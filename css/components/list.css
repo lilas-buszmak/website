@@ -1,0 +1,35 @@
+/* ── List component ── */
+
+/* Inline horizontal list */
+.list-inline {
+  list-style: none;
+  padding-left: 0;
+}
+
+.list-inline > li {
+  display: inline;
+  padding: 0 20px;
+}
+
+.list-inline > li:first-child {
+  padding-left: 0;
+}
+
+.list-inline > li a {
+  font-size: 1rem;
+  font-weight: 500;
+  text-decoration: none;
+  color: #1a1a1a;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  transition: color 0.2s;
+}
+
+.list-inline > li a:hover {
+  color: #6c63ff;
+}
+
+.list-inline > li a i {
+  font-size: 1.15rem;
+}

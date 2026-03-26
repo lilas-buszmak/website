@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile</title>
+
+    <!-- Font Awesome icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    >
+
+    <!-- Single link to style.css (which imports all components) -->
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+
+    <!-- ══════════════════════════════
+         BANNER / HERO SECTION
+    ══════════════════════════════ -->
+    <div class="banner">
+      <div class="container">
+        <h1>Hello, I'm Lilas 😎</h1>
+        <h2>Passionate about music, travel and running.</h2>
+        <a href="#profile" class="btn-blue">Discover more</a>
+      </div>
+    </div>
+
+    <!-- ══════════════════════════════
+         PROFILE CARDS
+    ══════════════════════════════ -->
+    <div id="profile" class="profile-section">
+
+      <!-- Card 1 · Introduction -->
+      <div class="card-white text-center">
+        <img
+          class="avatar"
+          src="images/photo_moi.jpg"
+          alt="Lilas' profile picture"
+        >
+        <p>
+          I love Bad Bunny, traveling, discovering new cultures and running
+          <i class="fa-solid fa-person-running"></i>.
+          I came to IESEG because I love learning about new cultures
+          and speaking English.
+        </p>
+        <a class="btn btn-purple" href="https://www.ieseg.fr/" target="_blank">
+          Discover IESEG
+        </a>
+      </div>
+
+      <!-- Card 2 · Bad Bunny -->
+      <div class="card-white">
+        <h2 class="section-title">Bad Bunny <i class="fa-solid fa-carrot"></i></h2>
+        <p>
+          I am passionate about <strong>Bad Bunny</strong>. Listening to his music
+          takes me to the other side of the world — I want to learn to dance salsa
+          and learn Spanish. It's just <em>amazing</em>.
+        </p>
+      </div>
+
+      <!-- Card 3 · Travel -->
+      <div class="card-white">
+        <h2 class="section-title">Travel <i class="fa-solid fa-plane"></i></h2>
+        <p>
+          I am passionate about <strong>Traveling</strong>. Going anywhere
+          and discovering new cultures — in Asia, Europe, Africa, Latin America.
+          Every trip changes how I see the world.
+        </p>
+      </div>
+
+      <!-- Card 4 · Running -->
+      <div class="card-white">
+        <h2 class="section-title">Running <i class="fa-solid fa-person-running"></i></h2>
+        <p>
+          I love <strong>Running</strong> without any real goal in mind,
+          just to let off steam and breathe in the fresh air.
+          Whether in the sun or in the rain, as long as I'm out in nature.
+        </p>
+      </div>
+
+    </div>
+    <!-- ══ END PROFILE CARDS ══ -->
+
+
+    <!-- ══════════════════════════════
+         DESTINATIONS GRID
+         .cards > .card (flexbox grid)
+    ══════════════════════════════ -->
+    <div class="container" style="padding: 40px 40px;">
+
+      <h2 class="section-title" style="margin-bottom: 24px; font-size: 2rem;">
+        My dream destinations <i class="fa-solid fa-earth-americas"></i>
+      </h2>
+
+      <div class="cards">
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=300&h=300&fit=crop" alt="Tokyo">
+          <h3>Tokyo</h3>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1483729558449-99ef09a8c325?w=300&h=300&fit=crop" alt="Rio de Janeiro">
+          <h3>Rio de Janeiro</h3>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1571401835393-8c5f35328320?w=300&h=300&fit=crop" alt="Dakar">
+          <h3>Dakar</h3>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1518105779142-d975f22f1b0a?w=300&h=300&fit=crop" alt="Mexico City">
+          <h3>Mexico City</h3>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=300&h=300&fit=crop" alt="Bali">
+          <h3>Bali</h3>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=300&h=300&fit=crop" alt="New York">
+          <h3>New York</h3>
+        </div>
+
+      </div>
+      <!-- ══ END .cards ══ -->
+
+    </div>
+
+
+    <!-- ══════════════════════════════
+         TYPEFORM EMBED
+    ══════════════════════════════ -->
+    <div class="container" style="padding: 40px 40px 60px;">
+
+      <h2 class="section-title" style="margin-bottom: 24px; font-size: 2rem;">
+        Contact me <i class="fa-solid fa-envelope"></i>
+      </h2>
+
+      <!--
+        HOW TO REPLACE WITH YOUR OWN TYPEFORM:
+        1. Go to typeform.com → create a form
+        2. Share → Embed → copy the form ID (e.g. "XXdSaquq")
+        3. Replace XXdSaquq below with your ID in both the div and the script src
+      -->
+      <div data-tf-live="XXdSaquq"></div>
+      <script src="//embed.typeform.com/next/embed.js"></script>
+
+    </div>
+
+
+    <!-- ══════════════════════════════
+         FOOTER / SOCIAL LINKS
+    ══════════════════════════════ -->
+    <div class="profile-section">
+      <div class="card-white text-center">
+        <p id="footer-title">Follow me</p>
+        <ul class="list-inline">
+          <li>
+            <a href="https://www.instagram.com/" target="_blank">
+              <i class="fa-brands fa-instagram"></i> Instagram
+            </a>
+          </li>
+          <li>
+            <a href="https://x.com/" target="_blank">
+              <i class="fa-brands fa-x-twitter"></i> X
+            </a>
+          </li>
+          <li>
+            <a href="https://www.tiktok.com/fr/" target="_blank">
+              <i class="fa-brands fa-tiktok"></i> TikTok
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+  </body>
+</html>

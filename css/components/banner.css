@@ -1,0 +1,29 @@
+/* ── Banner / Hero component ── */
+.banner {
+  /* Background image with a flat dark overlay for readability */
+  background-image:
+    linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+    url("https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=1600&fit=crop");
+  background-size: cover;
+  background-position: center;
+
+  /* Spacing top and bottom */
+  padding: 150px 0;
+}
+
+/* Title inside the banner */
+.banner h1 {
+  color: #ffffff;
+  font-size: 50px;
+  font-weight: bold;
+  margin-bottom: 16px;
+}
+
+/* Subtitle inside the banner */
+.banner h2 {
+  color: #ffffff;
+  font-size: 28px;
+  font-weight: 300;
+  opacity: 0.85;
+  margin-bottom: 32px;
+}

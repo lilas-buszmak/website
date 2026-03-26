@@ -1,0 +1,41 @@
+/* ── Button component ── */
+
+/* Base button style — reusable on any element */
+.btn {
+  display: inline-block;
+  padding: 12px 28px;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.2s, opacity 0.2s;
+  border: none;
+}
+
+/* Primary purple button */
+.btn-purple {
+  background-color: #6c63ff;
+  color: #ffffff;
+}
+
+.btn-purple:hover {
+  background-color: #574fd6;
+}
+
+/* Blue button — used in the banner */
+.btn-blue {
+  background-color: #6c63ff;
+  color: #ffffff;
+  display: inline-block;
+  padding: 14px 32px;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 0.2s;
+}
+
+.btn-blue:hover {
+  background-color: #574fd6;
+}

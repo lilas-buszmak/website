@@ -1,0 +1,83 @@
+/* ════════════════════════════════════
+   style.css — main stylesheet
+   Imports Google Fonts + all components
+   ════════════════════════════════════ */
+
+/* Importing Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=DM+Sans:wght@300;400;500;600;700&display=swap");
+
+/* Importing component files */
+@import url("components/avatar.css");
+@import url("components/banner.css");
+@import url("components/button.css");
+@import url("components/card.css");
+@import url("components/list.css");
+
+/* ── Reset ── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ── General rules ── */
+body {
+  font-family: 'DM Sans', sans-serif;
+  background-color: #eef0f3;
+  color: #1a1a1a;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+  font-weight: bold;
+}
+
+a {
+  text-decoration: none;
+  transition: opacity 0.2s;
+}
+
+a:hover {
+  opacity: 0.8;
+}
+
+p {
+  font-size: 1rem;
+  line-height: 1.75;
+  margin-bottom: 20px;
+}
+
+/* ── Container: centers page content ── */
+.container {
+  width: 900px;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0 40px;
+}
+
+/* ── Profile section (cards below banner) ── */
+.profile-section {
+  margin: 40px auto;
+  width: 700px;
+  max-width: 100%;
+}
+
+/* ── Text utilities ── */
+.text-center {
+  text-align: center;
+}
+
+/* ── Footer title ── */
+#footer-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.3rem;
+  color: #3d4a5c;
+  margin-bottom: 16px;
+}
+
+/* ── Section headings ── */
+h2.section-title {
+  font-size: 1.5rem;
+  color: #5aab9e;
+  margin-bottom: 12px;
+}
